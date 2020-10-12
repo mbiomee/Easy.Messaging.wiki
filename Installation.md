@@ -4,9 +4,9 @@ dotnet add package Easy.Messaging --version 1.0.1
 ```
 or add to package referance
 
-```
+```csharp
 <ItemGroup>
-<PackageReference Include="Easy.Messaging" Version="1.0.1" />
+    <PackageReference Include="Easy.Messaging" Version="1.0.1" />
 </ItemGroup>
 ```
 
