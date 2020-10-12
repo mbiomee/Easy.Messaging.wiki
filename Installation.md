@@ -13,7 +13,7 @@ or add to package referance
 Add configuration section to your appsettings.json
 for publisher
 
-```
+```json
 "RabbitMQPublisher": {
     "Host": "rabbitmq",
     "Username": "rabbitmquser",
@@ -23,7 +23,7 @@ for publisher
 ```
 
 for handler
-```
+```json
 "RabbitMQHandler": {
     "Host": "rabbitmq",
     "Username": "rabbitmquser",
