@@ -42,7 +42,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Easy.Messaging;
 using Easy.Messaging.Configuration;
-namespace Pitstop.Application.VehicleManagement
+namespace Demo.Application.DemoService
 {
     public class Startup
     {
