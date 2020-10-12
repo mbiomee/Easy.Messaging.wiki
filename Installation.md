@@ -33,3 +33,33 @@ for handler
     "RoutingKey": ""
   },
 ```
+configure services in startup.cs file
+```csharp
+using System;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using Easy.Messaging;
+using Easy.Messaging.Configuration;
+namespace Pitstop.Application.VehicleManagement
+{
+    public class Startup
+    {
+        private IConfiguration _configuration;
+
+        public Startup(IConfiguration configuration)
+        {
+            _configuration = configuration;
+        }
+
+        // This method gets called by the runtime. Use this method to add services to the container.
+        public void ConfigureServices(IServiceCollection services)
+        {
+            // add messagepublisher
+            services.UseRabbitMQMessagePublisher(_configuration);
+            // add messagepublisher
+            services.UseRabbitMQMessageHandler(_configuration);
+        }
+
+```
