@@ -1,3 +1,5 @@
+to implement Command class
+
 ```csharp
 using Demo.CustomerManagementAPI.Commands;
 using Easy.Messaging;
