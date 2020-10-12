@@ -61,5 +61,7 @@ namespace Demo.Application.DemoService
             // add messagepublisher
             services.UseRabbitMQMessageHandler(_configuration);
         }
+    }
+}
 
 ```
